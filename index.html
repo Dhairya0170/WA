@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#24326A">
+<title>Western Australia | Service Pages</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&display=swap');
+:root{--navy:#24326A;--deep:#151F43;--orange:#FE6019;--pale:#F1F4FB;--line:#DCE3EE}
+*{box-sizing:border-box}
+html,body{min-height:100%;margin:0}
+body{font-family:'Instrument Sans',Arial,sans-serif;color:var(--deep);background:radial-gradient(ellipse at 80% 0%,#e3eaf8 0%,transparent 45%),var(--pale);-webkit-font-smoothing:antialiased}
+main{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:48px 22px}
+.wrap{width:min(850px,100%)}
+.eyebrow{display:flex;align-items:center;justify-content:center;gap:9px;color:#566580;text-transform:uppercase;letter-spacing:.15em;font-weight:800;font-size:12px;margin:0 0 15px}
+.eyebrow:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--orange)}
+h1{font-size:clamp(35px,5.4vw,62px);line-height:1.04;letter-spacing:-.055em;text-align:center;margin:0;color:var(--navy);font-weight:800}
+h1 span{background:linear-gradient(105deg,var(--navy),var(--orange));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{text-align:center;color:#58657b;font-size:16px;line-height:1.5;margin:16px 0 38px}
+.links{display:grid;gap:13px}
+.service{width:100%;min-height:90px;display:flex;align-items:center;gap:20px;padding:20px 25px;border-radius:17px;background:white;border:1px solid var(--line);box-shadow:0 5px 16px #151f4309;color:var(--deep);text-align:left;text-decoration:none;transition:transform .22s,box-shadow .22s,border-color .22s}
+.service .num{display:grid;place-items:center;width:45px;height:45px;flex:0 0 45px;border-radius:12px;background:#eef2fa;color:var(--navy);font-weight:800;font-size:15px}
+.service .name{font-size:clamp(17px,2.5vw,23px);font-weight:800;letter-spacing:-.025em;line-height:1.2;flex:1}
+.service .status{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:12px;font-weight:700;color:#8793a6}
+.service .arrow{font-size:24px;color:#9ca9bc;margin-left:3px}
+.service.live{border-color:#a5d9ba;cursor:pointer}
+.service.live:hover,.service.live:focus-visible{transform:translateY(-3px);border-color:#49b47c;box-shadow:0 15px 32px #24326a1c;outline:none}
+.service.live .num{background:linear-gradient(125deg,var(--navy),var(--orange));color:#fff}
+.service.live .status{color:#198653}
+.tick{display:grid;place-items:center;width:25px;height:25px;background:#1ca666;color:#fff;border-radius:50%;font-size:15px;font-weight:800}
+.service.live .arrow{color:var(--orange)}
+.service.pending{cursor:default}
+.footer-note{text-align:center;font-size:12px;color:#7b879a;margin:24px 0 0}
+@media(max-width:540px){main{padding:32px 15px}.sub{font-size:14px;margin-bottom:27px}.service{min-height:83px;padding:16px 14px;gap:11px;border-radius:13px}.service .num{width:35px;height:35px;flex-basis:35px;font-size:12px}.service .status{font-size:10px}.service .arrow{font-size:18px}.service .name{font-size:17px}.tick{width:21px;height:21px;font-size:13px}}
+@media(max-width:380px){.service{gap:8px}.service .status{font-size:0}.service .status .tick{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.service{transition:none}}
+</style>
+</head>
+<body>
+<main><div class="wrap">
+<p class="eyebrow">WA Software Development</p>
+<h1>Western Australia<br><span>Service Pages</span></h1>
+<p class="sub">Explore our business automation and software solutions.</p>
+<div class="links" aria-label="Service pages">
+<div class="service pending"><span class="num">01</span><span class="name">Business Automation Perth</span><span class="status">Coming soon</span><span class="arrow" aria-hidden="true">↗</span></div>
+<a class="service live" href="http://dhairya0170.github.io/WA/workflow.html"><span class="num">02</span><span class="name">Workflow Automation Perth</span><span class="status"><span class="tick" aria-label="Completed">✓</span> Live</span><span class="arrow" aria-hidden="true">↗</span></a>
+<div class="service pending"><span class="num">03</span><span class="name">System Integration Perth</span><span class="status">Coming soon</span><span class="arrow" aria-hidden="true">↗</span></div>
+<div class="service pending"><span class="num">04</span><span class="name">Custom Business Dashboards</span><span class="status">Coming soon</span><span class="arrow" aria-hidden="true">↗</span></div>
+<div class="service pending"><span class="num">05</span><span class="name">Business Intelligence Solutions</span><span class="status">Coming soon</span><span class="arrow" aria-hidden="true">↗</span></div>
+</div>
+<p class="footer-note">Completed services are marked with a green tick.</p>
+</div></main>
+</body>
+</html>
